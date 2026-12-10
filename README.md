@@ -83,6 +83,12 @@ Further details can be found in the [Wiki](https://github.com/DitroniX/Display-U
 ![Display User Panel Proto in DIn Enclosure](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20in%20DIN%20Enclosure%20%28Accessories%29.png)
 
 
+## Purchase
+
+Shop for GR34 and GR35 display boards and compatible DIN enclosures directly from DitroniX. Match the panel to the enclosure and main board before ordering. Check the eBay store for current listings.
+
+<p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
+
 ## Updates
 
 -   26-05-20 - Both Versions of the User Display (VG34 and VG35), are now is stock.
@@ -94,8 +100,25 @@ Further details can be found in the [Wiki](https://github.com/DitroniX/Display-U
 -   26-12-15 - In Beta Development 
 -   25-12-01 - Project Launched
 
-## Purchase
+## Further information
 
-Shop for GR34 and GR35 display boards and compatible DIN enclosures directly from DitroniX. Match the panel to the enclosure and main board before ordering. Check the eBay store for current listings.
+| Project resources | Community and support |
+| --- | --- |
+| [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/discussions) for questions and feedback |
+| [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/issues) for bug reports and fixes |
+| [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
+| [Project wiki](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/wiki) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
-<p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
+[Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
+
+**Dave Williams · Maidstone, UK**
+
+Electronics engineer, software developer, R&D support, RF engineering, product certification and testing, and STEM ambassador.
+
+## STEM
+
+**Supporting [STEM Learning](https://www.stem.org.uk/)**
+
+Life is one long exciting learning curve, help others by setting the seed to knowledge.
+
+<p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>

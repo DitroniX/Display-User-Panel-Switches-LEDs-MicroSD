@@ -3,13 +3,20 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
 | --- | --- |
-| [GP14 Mixed Mode GPIO Test](GP14_Mixed_Mode_GPIO_Test/) | Arduino sketches. |
-| [GP2 Mixed Mode GPIO Test](GP2_Mixed_Mode_GPIO_Test/) | Arduino sketches. |
-| [MicroSD Test](MicroSD_Test/) | Arduino sketches. |
-| [Panel Test ESPKnack](Panel_Test_ESPKnack/) | Arduino sketches. |
-| [Panel Test IPEM Plus](Panel_Test_IPEM_Plus/) | Arduino sketches. |
+| [GP14 Mixed Mode GPIO Test](GP14_Mixed_Mode_GPIO_Test/) | Exercise a GPIO as both an input and an output. |
+| [GP2 Mixed Mode GPIO Test](GP2_Mixed_Mode_GPIO_Test/) | Exercise a GPIO as both an input and an output. |
+
+### Display and storage
+
+| Example or folder | What it provides |
+| --- | --- |
+| [MicroSD Test](MicroSD_Test/) | Exercise microSD file operations. Use a test card for write tests. |
+| [Panel Test ESPKnack](Panel_Test_ESPKnack/) | Check the display panel and its controls. |
+| [Panel Test IPEM Plus](Panel_Test_IPEM_Plus/) | Check the display panel and its controls. |
 <!-- /ditronix-code-index -->
 
 ** Display User Panel -Switches LEDs MicroSD **

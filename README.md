@@ -2,7 +2,7 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki)
+[![DitroniX WiKi Pages](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/ipem-plus/)
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD?tab=readme-ov-file#updates)
 
@@ -72,14 +72,14 @@ Two interfaces are provided.
 	- 0.96" OLED
 	- 1.1" OLED
 
-Pin assignments can be found in the [Wiki](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/wiki) Pages.
+Pin assignments can be found in the [Wiki](https://ditronix.github.io/projects/display-panels/) Pages.
 
 ### Mechanical
 
 The board is designed to fit/clip into the top of a Vange DIN Enclosure.
 It does not require any screws or clips, as the enclosure facilitates the board to be clipped in to the molding.
 
-Further details can be found in the [Wiki](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/wiki) Pages.
+Further details can be found in the [Wiki](https://ditronix.github.io/projects/display-panels/) Pages.
 ![Display User Panel Proto in DIn Enclosure](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20in%20DIN%20Enclosure%20%28Accessories%29.png)
 
 
@@ -107,7 +107,7 @@ Shop for GR34 and GR35 display boards and compatible DIN enclosures directly fro
 | [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/discussions) for questions and feedback |
 | [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/issues) for bug reports and fixes |
 | [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
-| [Project wiki](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/wiki) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+| [Project wiki](https://ditronix.github.io/projects/display-panels/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 

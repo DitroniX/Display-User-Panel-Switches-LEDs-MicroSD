@@ -1,48 +1,47 @@
+# GR34 and GR35 Display Panels datasheets and design information
+
+<!-- ditronix-resource-guide -->
+
+Hardware reference files, component documents and design graphics available in this folder.
+
+[GR34 and GR35 Display Panels documentation](https://ditronix.github.io/projects/display-panels/) · [Certification](../Certification/README.md)
+
+## Schematics and system overviews (PDF)
+
+- [Display User Panel VG-GR34 1.2604.101 Schematic BLK](Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic%20BLK.pdf)
+- [Display User Panel VG-GR34 1.2604.101 Schematic](Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic.pdf)
+
+## Datasheets, manuals and reference PDFs
+
+- [Display User Panel VG-GR35 1.2604.103 BLK](Display%20User%20Panel%20VG-GR35%201.2604.103%20BLK.pdf)
+- [Display User Panel VG-GR35 1.2604.103](Display%20User%20Panel%20VG-GR35%201.2604.103.pdf)
+
+## Board graphics and illustrations
+
+- [Display Panel  (Proto Ship Kit)](Display%20Panel%20%20%28Proto%20Ship%20Kit%29.png)
+- [Display Panel  Ship Kit)](Display%20Panel%20%20Ship%20Kit%29.png)
+- [Display Panel  with OLED Example](Display%20Panel%20%20with%20OLED%20Example.jpg)
+- [Display Panel (Proto)](Display%20Panel%20%28Proto%29.png)
+- [Display Panel Connections](Display%20Panel%20Connections.png)
+- [Display User Panel - Features](Display%20User%20Panel%20-%20Features.png)
+- [Display User Panel - Overview](Display%20User%20Panel%20-%20Overview.png)
+- [Display User Panel VG-GR34 1.2604.101 Schematic](Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic.png)
+- [Display User Panel VG-GR35 1.2604.103](Display%20User%20Panel%20VG-GR35%201.2604.103.png)
+- [ESPKnack Display Panel MicroSD](ESPKnack%20Display%20Panel%20MicroSD.png)
+- [ESPKnack Display Panel](ESPKnack%20Display%20Panel.png)
+- [GitHub WiKi](GitHub%20WiKi.png)
+- [IPEM Plus in DIN Enclosure (Accessories)](IPEM%20Plus%20in%20DIN%20Enclosure%20%28Accessories%29.png)
+- [Panel (Bottom)](Panel%20%28Bottom%29.png)
+- [Panel (Top)](Panel%20%28Top%29.png)
+
+## Repository notes
+
 ** Display User Panel -Switches LEDs MicroSD **
 
 ------------
 
 This folder contains applicable datasheets and design information.
 
+---
 
-
-
-## **Further Information**
-
-Additional information, and other technical details on this project, may be found in the related repository pages.
-
-**Repository Folders**
-
- - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
- -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
- - **Certification** *(Related Repository Project or Part, Certification Information)*
-
-**Repository Tabs**
-
- - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
- - **Discussions** *(Related Repository User Discussion Forum)*
- - **Issues** *(Related Repository Technical Issues and Fixes)*
-
-***
-
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · GR34 and GR35 Display Panels

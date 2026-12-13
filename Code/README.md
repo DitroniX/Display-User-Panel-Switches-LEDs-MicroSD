@@ -1,3 +1,5 @@
+**Arduino IDE board** · For `Panel_Test_IPEM_Plus`, select **ESP32C5 Dev Module**. For `Panel_Test_ESPKnack`, select **ESP32C6 Dev Module**. For the other sketches, follow the hardware notes in the sketch. Open the example sketch and select the connected port.
+
 <!-- ditronix-code-index -->
 ## Example index
 
@@ -30,7 +32,7 @@ This folder contains Example Source Code.
   PlatformIO code will automatically load required libraries and configure board.   See platformio.ini for information,
 
   Remember!  If ESP32-C3 based:
-  - Set the BOARD to ESP32-C3 DEV MODULE (or similar).
+
   - You may set the BAUD rate to 921600 to speed up flashing.
   - The SDK does NOT need external power to flash and will take Power from the USB 5V.
   

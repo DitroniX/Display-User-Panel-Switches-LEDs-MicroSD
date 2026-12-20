@@ -91,3 +91,6 @@ Code/
 ├── Panel_Test_IPEM_Plus/
 ```
 
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/wiki/Board-Devices-and-Functions)

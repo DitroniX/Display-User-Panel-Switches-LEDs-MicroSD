@@ -7,8 +7,8 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 
 | Board revision | Colour PDF | BK (black) PDF |
 | --- | --- | --- |
+| VG-GR35 1.2604.103 | [Colour](Display%20User%20Panel%20VG-GR35%201.2604.103%20Schematic.pdf) | [BK (black)](Display%20User%20Panel%20VG-GR35%201.2604.103%20Schematic%20BK.pdf) |
 | 1.2604.101 | [Colour](Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic.pdf) | [BK (black)](Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic%20BLK.pdf) |
-| GR35 — 1.2604.103 | Not Available | Not Available |
 <!-- schematic-pdf-table:end -->
 
 <!-- ditronix-resource-guide -->
@@ -16,11 +16,6 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 Hardware reference files, component documents and design graphics available in this folder.
 
 [GR34 and GR35 Display Panels documentation](https://ditronix.github.io/projects/display-panels/) · [Certification](../Certification/README.md)
-
-## Datasheets, manuals and reference PDFs
-
-- [Display User Panel VG-GR35 1.2604.103 BLK](Display%20User%20Panel%20VG-GR35%201.2604.103%20BLK.pdf)
-- [Display User Panel VG-GR35 1.2604.103](Display%20User%20Panel%20VG-GR35%201.2604.103.pdf)
 
 ## Board graphics and illustrations
 

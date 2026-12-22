@@ -1,15 +1,21 @@
 # GR34 and GR35 Display Panels datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 1.2604.101 | [Colour](Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic.pdf) | [BK (black)](Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic%20BLK.pdf) |
+| GR35 — 1.2604.103 | Not Available | Not Available |
+<!-- schematic-pdf-table:end -->
+
 <!-- ditronix-resource-guide -->
 
 Hardware reference files, component documents and design graphics available in this folder.
 
 [GR34 and GR35 Display Panels documentation](https://ditronix.github.io/projects/display-panels/) · [Certification](../Certification/README.md)
-
-## Schematics and system overviews (PDF)
-
-- [Display User Panel VG-GR34 1.2604.101 Schematic BLK](Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic%20BLK.pdf)
-- [Display User Panel VG-GR34 1.2604.101 Schematic](Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic.pdf)
 
 ## Datasheets, manuals and reference PDFs
 
@@ -25,7 +31,6 @@ Hardware reference files, component documents and design graphics available in t
 - [Display Panel Connections](Display%20Panel%20Connections.png)
 - [Display User Panel - Features](Display%20User%20Panel%20-%20Features.png)
 - [Display User Panel - Overview](Display%20User%20Panel%20-%20Overview.png)
-- [Display User Panel VG-GR34 1.2604.101 Schematic](Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic.png)
 - [Display User Panel VG-GR35 1.2604.103](Display%20User%20Panel%20VG-GR35%201.2604.103.png)
 - [ESPKnack Display Panel MicroSD](ESPKnack%20Display%20Panel%20MicroSD.png)
 - [ESPKnack Display Panel](ESPKnack%20Display%20Panel.png)

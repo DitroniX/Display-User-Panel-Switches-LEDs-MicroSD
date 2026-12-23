@@ -12,7 +12,7 @@ Use this folder to explore the code and firmware for **GR34 and GR35 Display Pan
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/display-panels/) · [Board devices](https://docs.ditronix.net/projects/display-panels/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/display-panels/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/discussions)
+[Project overview](https://docs.ditronix.net/projects/display-panels/) · [Board devices](https://docs.ditronix.net/projects/display-panels/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/display-panels/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/display-panels/Updates) · [Discussions](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Inputs, outputs and I²C peripherals
